@@ -1,0 +1,6 @@
+E001;Ana Torres;15;18;12
+E002;Luis Pérez;8;10;12
+E003;Marta Ruiz;20;18;19
+E004;Pedro Gómez;10;11;12
+E005;Sofía Mena;9;7;10
+E006;Carlos Vega;14;16;15
